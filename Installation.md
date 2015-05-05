@@ -10,6 +10,6 @@ All the configuration and working files will be placed in your ~/.auto-display-m
 If you want to use this script system-wide, you will have to create simple wrappers for autodm and autodm-config, which have this general format:
 
     #!/bin/bash
-    cd auto/display/manager/source/path && path/to/your/ruby/interpreter ./autodm(-config)
+    cd auto/display/manager/source/path && path/to/your/ruby/interpreter ./autodm(-config) $@
 
 You can even place those wrappers in /usr/bin if you are root, so that you have simple access to auto-display-manager from anywhere.
