@@ -1,0 +1,1 @@
+The PID file is stored in ~/.auto-display-manager/autodm.pid. It is used by autodm to determine if daemon is running and kill it on user' s request. Do not ever edit this file.
