@@ -1,4 +1,4 @@
-This file is stored in ~/.auto-display-manager/state.yml and describes auto-display-manager' s state as well as states of all defined outputs. It has the structure as follows:
+This file is stored in ~/.auto-display-manager/state.yml and describes auto-display-manager' s state as well as states of all defined outputs in YAML format. It has the structure as follows:
 
     ---
     :process: :running/:stopped
