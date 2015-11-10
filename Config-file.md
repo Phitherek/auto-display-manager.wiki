@@ -1,4 +1,4 @@
-Config file is stored in ~/.auto-display-manager/config.yml and describes auto-display-manager' s configuration in YAML format. Its structure is built as follows:
+This file is stored in ~/.auto-display-manager/config.yml and describes auto-display-manager' s configuration in YAML format. Its structure is built as follows:
 
 
     ---
