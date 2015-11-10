@@ -12,4 +12,4 @@ If you want to use this script system-wide, you will have to create simple wrapp
     #!/bin/bash
     cd auto/display/manager/source/path && path/to/your/ruby/interpreter ./autodm(-config) $@
 
-You can even place those wrappers in /usr/bin if you are root, so that you have simple access to auto-display-manager from anywhere.
+You can even place those wrappers in /usr/bin if you are root, so that you have simple access to auto-display-manager from anywhere. You can use wrapper templates included in the repository.
