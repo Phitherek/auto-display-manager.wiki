@@ -6,12 +6,21 @@ This file is stored in ~/.auto-display-manager/config.yml and describes auto-dis
     - :display1_key
     - :display2_key
     - ...
-    :display1_key:
-      :str: DISPLAY1_STRING
-      :options: "display1_xrandr_options"
-    :display2_key
-      :str: DISPLAY2_STRING
-      :options: "display2_xrandr_options"
+    :profiles:
+    - profile1_name
+    - profile2_name
+    - ...
+    profile1_name:
+      :display1_key:
+        :str: DISPLAY1_STRING
+        :options: "display1_xrandr_options"
+      :display2_key
+        :str: DISPLAY2_STRING
+        :options: "display2_xrandr_options"
+    profile2_name:
+      display1_key:
+        :str: DISPLAY1_STRING
+        :options: "display1_xrandr_options"
     ...
 
 
