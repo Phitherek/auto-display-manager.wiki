@@ -26,6 +26,6 @@ This file is stored in ~/.auto-display-manager/config.yml and describes auto-dis
 
 where ... means more similar entries. This file is updated by autodm-config, but feel free to edit it manually if you know what you are doing.
 
-== Conversion from v. 0.1 to v. 1.0 and later ==
+## Conversion from v. 0.1 to v. 1.0 and later
 
 Version 1.0 introduced display profiles to the config file. You can use the autodm-config-convert-01-10.rb to convert your old configuration file to the new format. Your old configuration will be saved as a 'default' display profile.
