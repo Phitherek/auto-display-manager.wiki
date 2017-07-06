@@ -28,4 +28,4 @@ where ... means more similar entries. This file is updated by autodm-config, but
 
 ## Conversion from v. 0.1 to v. 1.0 and later
 
-Version 1.0 introduced display profiles to the config file. You can use the autodm-config-convert-01-10.rb to convert your old configuration file to the new format. Your old configuration will be saved as a 'default' display profile.
+Version 1.0 introduced display profiles to the config file. You can use the provided `autodm-config-convert-01-10.rb` script to convert your old configuration file to the new format. Your old configuration will be saved as a 'default' display profile.
